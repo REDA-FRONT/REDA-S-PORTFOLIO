@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رضا محمد — مواقع سريعة لمحلات صغيرة في مصر</title>
+<meta name="description" content="مبرمج مواقع في القاهرة. مواقع عربية وإنجليزية سريعة لمحلات الكيك والعود والعسل وملابس الأطفال، والطلب كله على إنستجرام.">
+<meta name="theme-color" content="#0c0b0a">
+<meta name="color-scheme" content="dark light">
+
+<!-- Open Graph. Absolute for the reda-portfolio repo; update both URLs if the repo name changes. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Reda Mohammed">
+<meta property="og:title" content="رضا محمد — مواقع سريعة لمحلات صغيرة في مصر">
+<meta property="og:description" content="مواقع عربية وإنجليزية سريعة لمحلات الكيك والعود والعسل وملابس الأطفال. الطلب كله على إنستجرام.">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://reda-front.github.io/reda-portfolio/">
+<meta property="og:image" content="https://reda-front.github.io/reda-portfolio/assets/shots/cakes-desktop.png">
+<meta property="og:image:alt" content="موقع قطر الندى للكيك على الكمبيوتر">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./assets/favicon.svg">
+<link rel="stylesheet" href="./css/fonts.css">
+<link rel="stylesheet" href="./css/style.css">
+<noscript><style>.reveal,.reveal-hero{opacity:1!important;transform:none!important;filter:none!important;animation:none!important}</style></noscript>
+
+<script>
+/* Runs before first paint: restore theme and language, or pick them once. */
+(function () {
+  var root = document.documentElement;
+  root.className += ' boot';
+
+  var theme = null, lang = null;
+  try {
+    theme = localStorage.getItem('rm-theme');
+    lang = localStorage.getItem('rm-lang');
+  } catch (e) {}
+
+  if (theme !== 'dark' && theme !== 'light') {
+    var mq = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)');
+    theme = (mq && mq.matches) ? 'light' : 'dark';
+  }
+  root.setAttribute('data-theme', theme);
+  root.style.colorScheme = theme;
+
+  if (lang !== 'ar' && lang !== 'en') {
+    var prefs = navigator.languages && navigator.languages.length
+      ? navigator.languages
+      : [navigator.language || 'ar'];
+    lang = String(prefs[0] || 'ar').toLowerCase().indexOf('en') === 0 ? 'en' : 'ar';
+  }
+  root.setAttribute('lang', lang);
+  root.setAttribute('dir', lang === 'en' ? 'ltr' : 'rtl');
+
+  /* Failsafe: never leave the page hidden if the main script fails to run. */
+  window.setTimeout(function () {
+    root.classList.remove('boot');
+    if (!window.__rmReady) root.classList.add('fallback');
+  }, 1200);
+})();
+</script>
+</head>
+<body>
+
+<a class="skip" href="#main" data-i18n="a11y.skip">تخطَّ إلى المحتوى</a>
+
+<header class="site-head">
+  <div class="wrap head-inner">
+    <a class="brand" href="#top" data-i18n-aria-label="brand.home" aria-label="رضا محمد، الصفحة الرئيسية">
+      <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <rect x="2.5" y="3.5" width="19" height="17" rx="3.2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M2.5 8.2h19" stroke="currentColor" stroke-width="1.5"/>
+        <circle cx="6.2" cy="5.9" r="1" fill="currentColor"/>
+        <path d="M8.4 13.6l3 2.6 4.4-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand-name" data-i18n="brand.name">رضا</span>
+      <span class="brand-role" data-i18n="brand.role">مواقع لمحلات</span>
+    </a>
+
+    <nav class="nav" data-i18n-aria-label="nav.label" aria-label="أقسام الصفحة">
+      <a href="#work" data-i18n="nav.work">الشغل</a>
+      <a href="#how" data-i18n="nav.how">الطريقة</a>
+      <a href="#get" data-i18n="nav.get">اللي بتاخده</a>
+    </nav>
+
+    <div class="controls">
+      <div class="seg" role="group" data-i18n-aria-label="lang.label" aria-label="اللغة">
+        <button type="button" class="seg-btn" data-lang="ar" lang="ar" aria-pressed="true">ع</button>
+        <button type="button" class="seg-btn" data-lang="en" lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" class="icon-btn" id="theme-toggle" aria-pressed="false" data-i18n-aria-label="theme.toLight" aria-label="التبديل إلى الوضع الفاتح">
+        <svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.4 8.4 0 1 0 10.2 10.2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+        </svg>
+        <svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4L17 7M7 17l-1.6 1.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ── Hero ───────────────────────────────────────────── -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <p class="eyebrow hero-eyebrow reveal-hero" style="--i:0" data-i18n="hero.eyebrow">مطور مواقع · القاهرة</p>
+
+      <h1 class="hero-title reveal-hero" style="--i:1" data-i18n="hero.title">محلك يستاهل موقع يبيع، مش صفحة إنستجرام بس.</h1>
+
+      <div class="hero-body reveal-hero" style="--i:2">
+        <p class="lead" data-i18n="hero.lead">أنا رضا. أبني مواقع عربية وإنجليزية سريعة لمحلات صغيرة: كيك، عود، عسل، وملابس أطفال. الطلب كله بيروح على إنستجرام، والملفات بتبقى ملكك.</p>
+
+        <div class="cta-row">
+          <a class="btn btn-primary wa-link" href="https://instagram.com/reda_mhmd.co" target="_blank" rel="noopener" data-wa>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5.2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              <circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.3" fill="currentColor"/>
+            </svg>
+            <span data-i18n="cta.whatsapp">كلّمني على إنستجرام</span>
+          </a>
+          <a class="btn btn-ghost" href="#work">
+            <span data-i18n="cta.work">شوف الشغل</span>
+            <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M5 12h13M12.5 6.5L19 12l-6.5 5.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <p class="proof" data-i18n="hero.proof">خمسة مواقع مفتوحة دلوقتي — من غير ما تسيب رقمك.</p>
+      </div>
+
+      <ul class="index-strip reveal-hero" style="--i:3" aria-label="مواقع في الصفحة">
+        <li data-i18n="index.1">قطر الندى</li>
+        <li data-i18n="index.2">دار ليالي</li>
+        <li data-i18n="index.3">سدرة سيناء</li>
+        <li data-i18n="index.4">توت</li>
+        <li lang="en" data-i18n="index.5">Vocalis</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ── Work ───────────────────────────────────────────── -->
+  <section class="section" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow reveal" data-i18n="work.eyebrow">01 — الشغل</p>
+        <h2 class="section-title reveal" id="work-title" data-i18n="work.title">خمسة مواقع، افتحهم بنفسك</h2>
+        <p class="section-note reveal" data-i18n="work.note">كل واحدة منهم محل صغير زي محلك. افتح أي واحدة على موبايلك وشوف بنفسك.</p>
+      </header>
+
+      <div class="cards">
+
+        <article class="card card-wide reveal">
+          <a class="card-link" href="./cakes/index.html" aria-describedby="note-cakes">
+            <div class="media">
+              <span class="frame"><img class="shot" src="./assets/shots/cakes-desktop.png" width="1356" height="847"
+                   alt="موقع قطر الندى للكيك على الكمبيوتر: صفحة فاتحة، صورة تورتة شوكولاتة، عنوان عربي كبير، وقائمة أسعار بخطوط رفيعة."
+                   data-i18n-alt="alt.cakesDesktop" loading="eager" decoding="async"></span>
+              <span class="phone">
+                <img src="./assets/shots/cakes-mobile.png" width="390" height="844"
+                     alt="نفس الموقع على الموبايل: العنوان والأزرار والصورة تحت بعض بعرض الشاشة."
+                     data-i18n-alt="alt.cakesMobile" loading="lazy" decoding="async">
+              </span>
+            </div>
+            <div class="card-body">
+              <div class="card-head">
+                <h3 class="card-title" data-i18n="card.cakes.title">قطر الندى</h3>
+                <span class="tag" data-i18n="card.cakes.tag">كيك وحلويات · المعادي</span>
+              </div>
+              <p class="card-note" id="note-cakes" data-i18n="card.cakes.note">حجز كيك مع قائمة أسعار ومواعيد العمل. محل صغير بيبان فخم.</p>
+              <span class="card-cta"><span data-i18n="card.open">افتح الموقع</span>
+                <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h13M12.5 6.5L19 12l-6.5 5.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+          </a>
+        </article>
+
+        <article class="card reveal">
+          <a class="card-link" href="./oud/index.html" aria-describedby="note-oud">
+            <div class="media">
+              <span class="frame"><img class="shot" src="./assets/shots/oud-desktop.png" width="1356" height="847"
+                   alt="موقع دار ليالي للعود على الكمبيوتر: خلفية داكنة، صورة زجاجة عود على جمر، عنوان سيريف كبير، وقائمة روائح بأسعارها."
+                   data-i18n-alt="alt.oudDesktop" loading="lazy" decoding="async"></span>
+              <span class="phone">
+                <img src="./assets/shots/oud-mobile.png" width="390" height="844"
+                     alt="دار ليالي على الموبايل: الصورة والعنوان وقائمة الروائح تحت بعض بعرض الشاشة."
+                     data-i18n-alt="alt.oudMobile" loading="lazy" decoding="async">
+              </span>
+            </div>
+            <div class="card-body">
+              <div class="card-head">
+                <h3 class="card-title" data-i18n="card.oud.title">دار ليالي</h3>
+                <span class="tag" data-i18n="card.oud.tag">عود وبخور · كوربة</span>
+              </div>
+              <p class="card-note" id="note-oud" data-i18n="card.oud.note">شرح لكل ريحة قبل ما تشتري. الصفحة بتبيع الإحساس قبل السعر.</p>
+              <span class="card-cta"><span data-i18n="card.open">افتح الموقع</span>
+                <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h13M12.5 6.5L19 12l-6.5 5.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+          </a>
+        </article>
+
+        <article class="card reveal">
+          <a class="card-link" href="./honey/index.html" aria-describedby="note-honey">
+            <div class="media">
+              <span class="frame"><img class="shot" src="./assets/shots/honey-desktop.png" width="1356" height="847"
+                   alt="موقع سدرة سيناء للعسل على الكمبيوتر: صورة برطمان عسل بشكل قوس، عنوان كبير، وقائمة أنواع العسل بأسعارها."
+                   data-i18n-alt="alt.honeyDesktop" loading="lazy" decoding="async"></span>
+              <span class="phone">
+                <img src="./assets/shots/honey-mobile.png" width="390" height="844"
+                     alt="سدرة سيناء على الموبايل: صورة البرطمان والعنوان وقائمة العسل تحت بعض بعرض الشاشة."
+                     data-i18n-alt="alt.honeyMobile" loading="lazy" decoding="async">
+              </span>
+            </div>
+            <div class="card-body">
+              <div class="card-head">
+                <h3 class="card-title" data-i18n="card.honey.title">سدرة سيناء</h3>
+                <span class="tag" data-i18n="card.honey.tag">عسل · سانت كاترين</span>
+              </div>
+              <p class="card-note" id="note-honey" data-i18n="card.honey.note">عسل من منحل واحد، مواعيد توصيل واضحة، والطلب على إنستجرام.</p>
+              <span class="card-cta"><span data-i18n="card.open">افتح الموقع</span>
+                <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h13M12.5 6.5L19 12l-6.5 5.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+          </a>
+        </article>
+
+        <article class="card reveal">
+          <a class="card-link" href="./kids/index.html" aria-describedby="note-kids">
+            <div class="media">
+              <span class="frame"><img class="shot" src="./assets/shots/kids-desktop.png" width="1356" height="847"
+                   alt="موقع توت لملابس الأطفال على الكمبيوتر: صورة طفلة بشكل قوس، عنوان كبير عن المقاس، وشبكة منتجات بأسعارها."
+                   data-i18n-alt="alt.kidsDesktop" loading="lazy" decoding="async"></span>
+              <span class="phone">
+                <img src="./assets/shots/kids-mobile.png" width="390" height="844"
+                     alt="توت على الموبايل: الصورة والعنوان وشبكة المنتجات تحت بعض بعرض الشاشة."
+                     data-i18n-alt="alt.kidsMobile" loading="lazy" decoding="async">
+              </span>
+            </div>
+            <div class="card-body">
+              <div class="card-head">
+                <h3 class="card-title" data-i18n="card.kids.title">توت</h3>
+                <span class="tag" data-i18n="card.kids.tag">ملابس أطفال · دجلة</span>
+              </div>
+              <p class="card-note" id="note-kids" data-i18n="card.kids.note">مقاسات بالسنتيمتر للأطفال. المشكلة اللي كل أم بتقابلها في المتجر.</p>
+              <span class="card-cta"><span data-i18n="card.open">افتح الموقع</span>
+                <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h13M12.5 6.5L19 12l-6.5 5.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+          </a>
+        </article>
+
+        <article class="card card-live reveal">
+          <a class="card-link" href="https://reda-front.github.io/VOCALS/" target="_blank" rel="noopener noreferrer" aria-describedby="note-vocalis">
+            <div class="media">
+              <span class="frame"><img class="shot" src="./assets/shots/vocalis-desktop.png" width="1356" height="847"
+                   alt="موقع Vocalis على الكمبيوتر: واجهة بنفسجية داكنة مع موجات صوت وبيانات حالة المحادثة."
+                   data-i18n-alt="alt.vocalisDesktop" loading="lazy" decoding="async"></span>
+              <span class="phone">
+                <img src="./assets/shots/vocalis-mobile.png" width="390" height="844"
+                     alt="Vocalis على الموبايل: نفس الواجهة البنفسجية بعرض الشاشة."
+                     data-i18n-alt="alt.vocalisMobile" loading="lazy" decoding="async">
+              </span>
+            </div>
+            <div class="card-body">
+              <div class="card-head">
+                <h3 class="card-title" lang="en">Vocalis</h3>
+                <span class="tag" data-i18n="card.vocalis.tag">موقع منتج · إنجليزي · شغال</span>
+              </div>
+              <p class="card-note" id="note-vocalis" data-i18n="card.vocalis.note">موقع منتج إنجليزي شغال على النت. نفس المستوى، بلغة تانية.</p>
+              <span class="card-cta"><span data-i18n="card.openNew">افتح في تاب جديد</span>
+                <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h13M12.5 6.5L19 12l-6.5 5.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── How it works ───────────────────────────────────── -->
+  <section class="section section-alt" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="eyebrow reveal" data-i18n="how.eyebrow">02 — الطريقة</p>
+        <h2 class="section-title reveal" id="how-title" data-i18n="how.title">من رسالة إنستجرام لموقع على النت</h2>
+      </header>
+
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step-num" aria-hidden="true">01</span>
+          <h3 data-i18n="how.s1.title">نتكلم على إنستجرام</h3>
+          <p data-i18n="how.s1.body">عشر دقايق: إيه اللي بتبيعه، صورك، أسعارك، ومواعيدك.</p>
+        </li>
+        <li class="step reveal" style="--d:80ms">
+          <span class="step-num" aria-hidden="true">02</span>
+          <h3 data-i18n="how.s2.title">تشوف التصميم قبل الكود</h3>
+          <p data-i18n="how.s2.body">صفحة كاملة على موبايلك، ونعدّلها لغاية ما ترتاح.</p>
+        </li>
+        <li class="step reveal" style="--d:160ms">
+          <span class="step-num" aria-hidden="true">03</span>
+          <h3 data-i18n="how.s3.title">الموقع يطلع على اسمك</h3>
+          <p data-i18n="how.s3.body">الدومين والاستضافة على اسمك، والملفات تتسلملك كلها.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ── What you get ───────────────────────────────────── -->
+  <section class="section" id="get" aria-labelledby="get-title">
+    <div class="wrap get-wrap">
+      <header class="section-head">
+        <p class="eyebrow reveal" data-i18n="get.eyebrow">03 — اللي بتاخده</p>
+        <h2 class="section-title reveal" id="get-title" data-i18n="get.title">اللي بيدخل في أي موقع أعمله</h2>
+      </header>
+
+      <ul class="get-list">
+        <li class="reveal">
+          <svg class="ico tick" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 12.5l4.5 4.5 10-10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span data-i18n="get.1">عربي وإنجليزي في نفس الموقع، والتبديل بزرار واحد.</span>
+        </li>
+        <li class="reveal" style="--d:60ms">
+          <svg class="ico tick" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 12.5l4.5 4.5 10-10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span data-i18n="get.2">الطلب على إنستجرام، من غير سلة شرا ولا فورمات طويلة.</span>
+        </li>
+        <li class="reveal" style="--d:120ms">
+          <svg class="ico tick" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 12.5l4.5 4.5 10-10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span data-i18n="get.3">الموبايل الأول: الصفحة تفتح بسرعة على نت ضعيف.</span>
+        </li>
+        <li class="reveal" style="--d:180ms">
+          <svg class="ico tick" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 12.5l4.5 4.5 10-10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span data-i18n="get.4">صورك وأسعارك ومواعيدك، بشكل تقدر تحدّثه بنفسك.</span>
+        </li>
+        <li class="reveal" style="--d:240ms">
+          <svg class="ico tick" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 12.5l4.5 4.5 10-10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span data-i18n="get.5">الملفات ملكك: الكود والدومين على اسمك، مش مربوطين بيا.</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ── Closing CTA ────────────────────────────────────── -->
+  <section class="section closing" aria-labelledby="close-title">
+    <div class="wrap closing-inner">
+      <p class="eyebrow reveal" data-i18n="close.eyebrow">الخطوة الأولى</p>
+      <h2 class="closing-title reveal" id="close-title" data-i18n="close.title">ابعتلي صورة من صفحتك على إنستجرام.</h2>
+      <p class="closing-note reveal" data-i18n="close.note">وأنا أقولك في رسالة واحدة إيه اللي ينفع يتحسن، وإيه اللي مش محتاج تصرف عليه.</p>
+      <div class="cta-row closing-cta reveal">
+        <a class="btn btn-primary wa-link" href="https://instagram.com/reda_mhmd.co" target="_blank" rel="noopener" data-wa>
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5.2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+            <circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.3" fill="currentColor"/>
+          </svg>
+          <span data-i18n="close.cta">افتح إنستجرام</span>
+        </a>
+        <span class="closing-small" data-i18n="close.small">الرسالة بتوصل عليّا مباشرة.</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <div class="foot-id">
+      <span class="brand-name" data-i18n="foot.name">رضا محمد</span>
+      <span class="foot-role" data-i18n="foot.role">مواقع عربية وإنجليزية لمحلات صغيرة · القاهرة</span>
+    </div>
+    <div class="foot-links">
+      <a href="https://instagram.com/reda_mhmd.co" target="_blank" rel="noopener" data-wa class="wa-link"><span data-i18n="foot.wa">إنستجرام</span></a>
+      <a href="#top"><span data-i18n="foot.top">فوق</span></a>
+    </div>
+    <p class="foot-year">© <span id="year">2026</span></p>
+  </div>
+</footer>
+
+<script src="./js/config.js"></script>
+<script src="./js/main.js"></script>
+</body>
+</html>

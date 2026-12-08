@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qatr El Nada — Cakes and pastries in Maadi</title>
+<meta name="description" content="Qatr El Nada: cakes and pastries made to order in Maadi, Cairo. Menu, prices, hours and delivery.">
+<meta name="theme-color" content="#f7f2e9">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Qatr El Nada — Cakes and pastries in Maadi">
+<meta property="og:description" content="Cakes and pastries made to order in Maadi, Cairo.">
+<meta property="og:locale" content="en_GB">
+<link rel="alternate" hreflang="ar" href="../index.html">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<script>
+(function () {
+  var d = document.documentElement;
+  d.classList.add('js');
+  try {
+    var t = localStorage.getItem('theme');
+    if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t);
+  } catch (e) {}
+})();
+</script>
+<link rel="stylesheet" href="../css/fonts.css">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<p class="demo">Concept demo — Qatr El Nada is a fictional shop. Products and prices are for display.</p>
+
+<header class="hdr">
+  <div class="wrap hdr__row">
+    <a class="brand" href="#top">
+      <span class="brand__name">Qatr El Nada</span>
+      <span class="brand__sub">Cakes and pastries</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#occasions">Occasions</a>
+      <a href="#visit">Hours</a>
+      <a href="#order">Order</a>
+    </nav>
+
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav">Menu</button>
+
+    <div class="hdr__tools">
+      <a class="tool" href="../index.html" hreflang="ar" lang="ar">عربي</a>
+      <button class="tool" type="button" data-theme-toggle aria-pressed="false"
+              data-label-light="Switch to light theme" data-label-dark="Switch to dark theme" aria-label="Switch to light theme">
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></svg>
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <p class="eyebrow">Maadi, Cairo</p>
+        <div class="hero__block">
+        <h1 class="hero__title">Cakes made to order</h1>
+        <p class="hero__lead">Butter, country ghee, one order at a time.</p>
+        <div class="hero__cta">
+          <a class="btn btn--solid" href="#order">Order</a>
+          <a class="link" href="#menu">Menu and prices</a>
+        </div>
+        </div>
+      </div>
+      <figure class="hero__media">
+        <img src="../img/hero.jpg" width="1200" height="1600" alt="Chocolate cake with a mousse filling on a sponge base">
+        <figcaption>Double chocolate — EGP 850 per kg</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="At a glance">
+    <div class="wrap facts__row">
+      <p>Butter and country ghee</p>
+      <p>Two days' notice</p>
+      <p>Delivery across Cairo</p>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="wrap menu__grid">
+
+      <div class="menu__main">
+        <header class="sec" data-reveal>
+          <p class="eyebrow">Menu</p>
+          <h2 class="sec__title">Prices</h2>
+          <p class="sec__lead">Prices are approximate. We confirm the final price in the message.</p>
+        </header>
+
+        <div class="group" id="menu-cakes" data-reveal>
+          <div class="group__head">
+            <h3 class="group__title">Cakes</h3>
+            <p class="group__note">One kilo minimum. Lettering on the cake is included.</p>
+          </div>
+          <ul class="rows">
+            <li class="row" data-name="Double chocolate cake" data-price="850" data-unit="kg">
+              <div class="row__text">
+                <h4 class="row__name">Double chocolate cake<span class="tag">Most ordered</span></h4>
+                <p class="row__desc">Moist chocolate sponge, ganache, light cream.</p>
+              </div>
+              <p class="row__price"><span class="num">850</span> <span class="cur">EGP / kg</span></p>
+              <div class="stepper" data-stepper data-qty="0">
+                <button class="stepper__b stepper__minus" type="button" data-step="-1" aria-label="Remove one double chocolate cake">−</button>
+                <span class="stepper__n" data-qty-out aria-hidden="true">0</span>
+                <button class="stepper__b stepper__plus" type="button" data-step="1" aria-label="Add a double chocolate cake">+</button>
+              </div>
+            </li>
+            <li class="row" data-name="Red velvet" data-price="950" data-unit="kg">
+              <div class="row__text">
+                <h4 class="row__name">Red velvet</h4>
+                <p class="row__desc">Soft red layers, real cream cheese.</p>
+              </div>
+              <p class="row__price"><span class="num">950</span> <span class="cur">EGP / kg</span></p>
+              <div class="stepper" data-stepper data-qty="0">
+                <button class="stepper__b stepper__minus" type="button" data-step="-1" aria-label="Remove one red velvet">−</button>
+                <span class="stepper__n" data-qty-out aria-hidden="true">0</span>
+                <button class="stepper__b stepper__plus" type="button" data-step="1" aria-label="Add a red velvet">+</button>
+              </div>
+            </li>
+            <li class="row" data-name="Lotus cake" data-price="900" data-unit="kg">
+              <div class="row__text">
+                <h4 class="row__name">Lotus cake</h4>
+                <p class="row__desc">Vanilla, lotus cream, crisp biscuit.</p>
+              </div>
+              <p class="row__price"><span class="num">900</span> <span class="cur">EGP / kg</span></p>
+              <div class="stepper" data-stepper data-qty="0">
+                <button class="stepper__b stepper__minus" type="button" data-step="-1" aria-label="Remove one lotus cake">−</button>
+                <span class="stepper__n" data-qty-out aria-hidden="true">0</span>
+                <button class="stepper__b stepper__plus" type="button" data-step="1" aria-label="Add a lotus cake">+</button>
+              </div>
+            </li>
+            <li class="row" data-name="Strawberry and cream" data-price="800" data-unit="kg">
+              <div class="row__text">
+                <h4 class="row__name">Strawberry and cream<span class="tag">Seasonal</span></h4>
+                <p class="row__desc">Light sponge, fresh strawberries, whipped cream.</p>
+              </div>
+              <p class="row__price"><span class="num">800</span> <span class="cur">EGP / kg</span></p>
+              <div class="stepper" data-stepper data-qty="0">
+                <button class="stepper__b stepper__minus" type="button" data-step="-1" aria-label="Remove one strawberry and cream cake">−</button>
+                <span class="stepper__n" data-qty-out aria-hidden="true">0</span>
+                <button class="stepper__b stepper__plus" type="button" data-step="1" aria-label="Add a strawberry and cream cake">+</button>
+              </div>
+            </li>
+            <li class="row" data-name="Pistachio and qishta" data-price="1100" data-unit="kg">
+              <div class="row__text">
+                <h4 class="row__name">Pistachio and qishta</h4>
+                <p class="row__desc">Country qishta and ground pistachio on a ghee sponge.</p>
+              </div>
+              <p class="row__price"><span class="num">1100</span> <span class="cur">EGP / kg</span></p>
+              <div class="stepper" data-stepper data-qty="0">
+                <button class="stepper__b stepper__minus" type="button" data-step="-1" aria-label="Remove one pistachio and qishta cake">−</button>
+                <span class="stepper__n" data-qty-out aria-hidden="true">0</span>
+                <button class="stepper__b stepper__plus" type="button" data-step="1" aria-label="Add a pistachio and qishta cake">+</button>
+              </div>
+            </li>
+            <li class="row" data-name="Mango cake" data-price="850" data-unit="kg">
+              <div class="row__text">
+                <h4 class="row__name">Mango cake<span class="tag">Seasonal</span></h4>
+                <p class="row__desc">Vanilla, mango cream, fresh mango.</p>
+              </div>
+              <p class="row__price"><span class="num">850</span> <span class="cur">EGP / kg</span></p>
+              <div class="stepper" data-stepper data-qty="0">
+                <button class="stepper__b stepper__minus" type="button" data-step="-1" aria-label="Remove one mango cake">−</button>
+                <span class="stepper__n" data-qty-out aria-hidden="true">0</span>
+                <button class="stepper__b stepper__plus" type="button" data-step="1" aria-label="Add a mango cake">+</button>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="group" id="menu-mini" data-reveal>
+          <div class="group__head">
+            <h3 class="group__title">Individual pieces</h3>
+          </div>
+          <ul class="rows">
+            <li class="row" data-name="Mini lotus cheesecake" data-price="85" data-unit="piece">
+              <div class="row__text">
+                <h4 class="row__name">Mini lotus cheesecake<span class="tag">Most ordered</span></h4>
+                <p class="row__desc">Biscuit base, creamy cheesecake.</p>
+              </div>
+              <p class="row__price"><span class="num">85</span> <span class="cur">EGP / piece</span></p>
+              <div class="stepper" data-stepper data-qty="0">
+                <button class="stepper__b stepper__minus" type="button" data-step="-1" aria-label="Remove one mini lotus cheesecake">−</button>
+                <span class="stepper__n" data-qty-out aria-hidden="true">0</span>
+                <button class="stepper__b stepper__plus" type="button" data-step="1" aria-label="Add a mini lotus cheesecake">+</button>
+              </div>
+            </li>
+            <li class="row" data-name="Fruit tart" data-price="70" data-unit="piece">
+              <div class="row__text">
+                <h4 class="row__name">Fruit tart</h4>
+                <p class="row__desc">Butter pastry, custard, fruit of the season.</p>
+              </div>
+              <p class="row__price"><span class="num">70</span> <span class="cur">EGP / piece</span></p>
+              <div class="stepper" data-stepper data-qty="0">
+                <button class="stepper__b stepper__minus" type="button" data-step="-1" aria-label="Remove one fruit tart">−</button>
+                <span class="stepper__n" data-qty-out aria-hidden="true">0</span>
+                <button class="stepper__b stepper__plus" type="button" data-step="1" aria-label="Add a fruit tart">+</button>
+              </div>
+            </li>
+            <li class="row" data-name="Chocolate éclair" data-price="60" data-unit="piece">
+              <div class="row__text">
+                <h4 class="row__name">Chocolate éclair</h4>
+                <p class="row__desc">Crisp choux, pastry cream, ganache.</p>
+              </div>
+              <p class="row__price"><span class="num">60</span> <span class="cur">EGP / piece</span></p>
+              <div class="stepper" data-stepper data-qty="0">
+                <button class="stepper__b stepper__minus" type="button" data-step="-1" aria-label="Remove one chocolate éclair">−</button>
+                <span class="stepper__n" data-qty-out aria-hidden="true">0</span>
+                <button class="stepper__b stepper__plus" type="button" data-step="1" aria-label="Add a chocolate éclair">+</button>
+              </div>
+            </li>
+            <li class="row" data-name="Brownies" data-price="280" data-unit="box">
+              <div class="row__text">
+                <h4 class="row__name">Brownies</h4>
+                <p class="row__desc">Six pieces, dark chocolate and walnut.</p>
+              </div>
+              <p class="row__price"><span class="num">280</span> <span class="cur">EGP / box</span></p>
+              <div class="stepper" data-stepper data-qty="0">
+                <button class="stepper__b stepper__minus" type="button" data-step="-1" aria-label="Remove one box of brownies">−</button>
+                <span class="stepper__n" data-qty-out aria-hidden="true">0</span>
+                <button class="stepper__b stepper__plus" type="button" data-step="1" aria-label="Add a box of brownies">+</button>
+              </div>
+            </li>
+            <li class="row" data-name="Decorated cupcakes" data-price="240" data-unit="box">
+              <div class="row__text">
+                <h4 class="row__name">Decorated cupcakes</h4>
+                <p class="row__desc">Six pieces, mixed flavours.</p>
+              </div>
+              <p class="row__price"><span class="num">240</span> <span class="cur">EGP / box</span></p>
+              <div class="stepper" data-stepper data-qty="0">
+                <button class="stepper__b stepper__minus" type="button" data-step="-1" aria-label="Remove one box of cupcakes">−</button>
+                <span class="stepper__n" data-qty-out aria-hidden="true">0</span>
+                <button class="stepper__b stepper__plus" type="button" data-step="1" aria-label="Add a box of cupcakes">+</button>
+              </div>
+            </li>
+            <li class="row" data-name="Cookies" data-price="210" data-unit="box">
+              <div class="row__text">
+                <h4 class="row__name">Cookies</h4>
+                <p class="row__desc">Six cookies, chocolate chips.</p>
+              </div>
+              <p class="row__price"><span class="num">210</span> <span class="cur">EGP / box</span></p>
+              <div class="stepper" data-stepper data-qty="0">
+                <button class="stepper__b stepper__minus" type="button" data-step="-1" aria-label="Remove one box of cookies">−</button>
+                <span class="stepper__n" data-qty-out aria-hidden="true">0</span>
+                <button class="stepper__b stepper__plus" type="button" data-step="1" aria-label="Add a box of cookies">+</button>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="group" id="menu-oriental" data-reveal>
+          <div class="group__head">
+            <h3 class="group__title">Oriental and petit fours</h3>
+          </div>
+          <ul class="rows">
+            <li class="row" data-name="Basbousa with qishta" data-price="220" data-unit="tray">
+              <div class="row__text">
+                <h4 class="row__name">Basbousa with qishta<span class="tag">Most ordered</span></h4>
+                <p class="row__desc">Semolina, ghee and qishta.</p>
+              </div>
+              <p class="row__price"><span class="num">220</span> <span class="cur">EGP / tray</span></p>
+              <div class="stepper" data-stepper data-qty="0">
+                <button class="stepper__b stepper__minus" type="button" data-step="-1" aria-label="Remove one tray of basbousa">−</button>
+                <span class="stepper__n" data-qty-out aria-hidden="true">0</span>
+                <button class="stepper__b stepper__plus" type="button" data-step="1" aria-label="Add a tray of basbousa">+</button>
+              </div>
+            </li>
+            <li class="row" data-name="Om Ali" data-price="95" data-unit="cup">
+              <div class="row__text">
+                <h4 class="row__name">Om Ali</h4>
+                <p class="row__desc">Nuts and coconut, served warm.</p>
+              </div>
+              <p class="row__price"><span class="num">95</span> <span class="cur">EGP / cup</span></p>
+              <div class="stepper" data-stepper data-qty="0">
+                <button class="stepper__b stepper__minus" type="button" data-step="-1" aria-label="Remove one Om Ali">−</button>
+                <span class="stepper__n" data-qty-out aria-hidden="true">0</span>
+                <button class="stepper__b stepper__plus" type="button" data-step="1" aria-label="Add an Om Ali">+</button>
+              </div>
+            </li>
+            <li class="row" data-name="Mixed baklava" data-price="1100" data-unit="kg">
+              <div class="row__text">
+                <h4 class="row__name">Mixed baklava</h4>
+                <p class="row__desc">Crisp filo, pistachio and walnut.</p>
+              </div>
+              <p class="row__price"><span class="num">1100</span> <span class="cur">EGP / kg</span></p>
+              <div class="stepper" data-stepper data-qty="0">
+                <button class="stepper__b stepper__minus" type="button" data-step="-1" aria-label="Remove one kilo of baklava">−</button>
+                <span class="stepper__n" data-qty-out aria-hidden="true">0</span>
+                <button class="stepper__b stepper__plus" type="button" data-step="1" aria-label="Add a kilo of baklava">+</button>
+              </div>
+            </li>
+            <li class="row" data-name="Assorted petit fours" data-price="600" data-unit="kg">
+              <div class="row__text">
+                <h4 class="row__name">Assorted petit fours</h4>
+                <p class="row__desc">Butter petit fours, assorted shapes.</p>
+              </div>
+              <p class="row__price"><span class="num">600</span> <span class="cur">EGP / kg</span></p>
+              <div class="stepper" data-stepper data-qty="0">
+                <button class="stepper__b stepper__minus" type="button" data-step="-1" aria-label="Remove one kilo of petit fours">−</button>
+                <span class="stepper__n" data-qty-out aria-hidden="true">0</span>
+                <button class="stepper__b stepper__plus" type="button" data-step="1" aria-label="Add a kilo of petit fours">+</button>
+              </div>
+            </li>
+            <li class="row" data-name="Gift box of 12" data-price="420" data-unit="box">
+              <div class="row__text">
+                <h4 class="row__name">Gift box of 12</h4>
+                <p class="row__desc">Minis and petit fours, wrapped.</p>
+              </div>
+              <p class="row__price"><span class="num">420</span> <span class="cur">EGP / box</span></p>
+              <div class="stepper" data-stepper data-qty="0">
+                <button class="stepper__b stepper__minus" type="button" data-step="-1" aria-label="Remove one gift box">−</button>
+                <span class="stepper__n" data-qty-out aria-hidden="true">0</span>
+                <button class="stepper__b stepper__plus" type="button" data-step="1" aria-label="Add a gift box">+</button>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="group" id="menu-seasonal" data-reveal>
+          <div class="group__head">
+            <h3 class="group__title">Eid and Ramadan</h3>
+            <p class="group__note">Seasonal orders two weeks ahead</p>
+          </div>
+          <ul class="rows">
+            <li class="row" data-name="Eid kahk with dates" data-price="450" data-unit="kg">
+              <div class="row__text">
+                <h4 class="row__name">Eid kahk with dates<span class="tag">Seasonal</span></h4>
+                <p class="row__desc">Ghee and date paste.</p>
+              </div>
+              <p class="row__price"><span class="num">450</span> <span class="cur">EGP / kg</span></p>
+              <div class="stepper" data-stepper data-qty="0">
+                <button class="stepper__b stepper__minus" type="button" data-step="-1" aria-label="Remove one kilo of kahk">−</button>
+                <span class="stepper__n" data-qty-out aria-hidden="true">0</span>
+                <button class="stepper__b stepper__plus" type="button" data-step="1" aria-label="Add a kilo of kahk">+</button>
+              </div>
+            </li>
+            <li class="row" data-name="Plain kahk" data-price="420" data-unit="kg">
+              <div class="row__text">
+                <h4 class="row__name">Plain kahk<span class="tag">Seasonal</span></h4>
+                <p class="row__desc">Icing sugar, light and crumbly.</p>
+              </div>
+              <p class="row__price"><span class="num">420</span> <span class="cur">EGP / kg</span></p>
+              <div class="stepper" data-stepper data-qty="0">
+                <button class="stepper__b stepper__minus" type="button" data-step="-1" aria-label="Remove one kilo of plain kahk">−</button>
+                <span class="stepper__n" data-qty-out aria-hidden="true">0</span>
+                <button class="stepper__b stepper__plus" type="button" data-step="1" aria-label="Add a kilo of plain kahk">+</button>
+              </div>
+            </li>
+            <li class="row" data-name="Ghorayeba" data-price="520" data-unit="kg">
+              <div class="row__text">
+                <h4 class="row__name">Ghorayeba<span class="tag">Seasonal</span></h4>
+                <p class="row__desc">Ghee, a pistachio on top.</p>
+              </div>
+              <p class="row__price"><span class="num">520</span> <span class="cur">EGP / kg</span></p>
+              <div class="stepper" data-stepper data-qty="0">
+                <button class="stepper__b stepper__minus" type="button" data-step="-1" aria-label="Remove one kilo of ghorayeba">−</button>
+                <span class="stepper__n" data-qty-out aria-hidden="true">0</span>
+                <button class="stepper__b stepper__plus" type="button" data-step="1" aria-label="Add a kilo of ghorayeba">+</button>
+              </div>
+            </li>
+            <li class="row" data-name="Ramadan hosting box" data-price="480" data-unit="box">
+              <div class="row__text">
+                <h4 class="row__name">Ramadan hosting box<span class="tag">Seasonal</span></h4>
+                <p class="row__desc">Kunafa, qatayef and basbousa. 15 pieces.</p>
+              </div>
+              <p class="row__price"><span class="num">480</span> <span class="cur">EGP / box</span></p>
+              <div class="stepper" data-stepper data-qty="0">
+                <button class="stepper__b stepper__minus" type="button" data-step="-1" aria-label="Remove one Ramadan box">−</button>
+                <span class="stepper__n" data-qty-out aria-hidden="true">0</span>
+                <button class="stepper__b stepper__plus" type="button" data-step="1" aria-label="Add a Ramadan box">+</button>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <aside class="menu__aside">
+        <figure class="shot">
+          <img src="../img/slice.jpg" width="1000" height="1250" alt="A slice of chocolate cake on a plate" loading="lazy">
+          <figcaption>A slice of the chocolate cake</figcaption>
+        </figure>
+      </aside>
+
+    </div>
+  </section>
+
+  <section class="occ" id="occasions">
+    <div class="wrap">
+      <header class="sec" data-reveal>
+        <p class="eyebrow">Occasions</p>
+        <h2 class="sec__title">For every occasion</h2>
+      </header>
+      <div class="occ__grid">
+        <article class="occ__item" data-reveal>
+          <span class="occ__n" aria-hidden="true">01</span>
+          <h3>Birthdays</h3>
+          <p>A name and an age, from 1 kg to 5 kg.</p>
+        </article>
+        <article class="occ__item" data-reveal>
+          <span class="occ__n" aria-hidden="true">02</span>
+          <h3>Weddings and engagements</h3>
+          <p>Tiered cakes and wrapped favours.</p>
+        </article>
+        <article class="occ__item" data-reveal>
+          <span class="occ__n" aria-hidden="true">03</span>
+          <h3>Eid</h3>
+          <p>Kahk, ghorayeba and gift boxes.</p>
+        </article>
+        <article class="occ__item" data-reveal>
+          <span class="occ__n" aria-hidden="true">04</span>
+          <h3>Ramadan</h3>
+          <p>Hosting boxes: kunafa, qatayef, basbousa.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <figure class="band">
+    <img src="../img/berries.jpg" width="1600" height="900" alt="Strawberry and cream cake on a wooden table" loading="lazy">
+    <figcaption class="wrap">Strawberry and cream — EGP 800 per kg</figcaption>
+  </figure>
+
+  <section class="visit" id="visit">
+    <div class="wrap">
+      <header class="sec" data-reveal>
+        <p class="eyebrow">Visit</p>
+        <h2 class="sec__title">Hours and delivery</h2>
+        <p class="status" data-status><span class="dot" aria-hidden="true"></span><span data-status-text>Open now</span></p>
+      </header>
+
+      <div class="visit__grid">
+        <table class="hours">
+          <caption class="sr-only">Opening hours</caption>
+          <tbody>
+            <tr data-day="6"><th scope="row">Saturday</th><td>10 am — 12 am</td></tr>
+            <tr data-day="0"><th scope="row">Sunday</th><td>10 am — 12 am</td></tr>
+            <tr data-day="1"><th scope="row">Monday</th><td>10 am — 12 am</td></tr>
+            <tr data-day="2"><th scope="row">Tuesday</th><td>10 am — 12 am</td></tr>
+            <tr data-day="3"><th scope="row">Wednesday</th><td>10 am — 12 am</td></tr>
+            <tr data-day="4"><th scope="row">Thursday</th><td>10 am — 12 am</td></tr>
+            <tr data-day="5"><th scope="row">Friday</th><td>2 pm — 12 am</td></tr>
+          </tbody>
+        </table>
+
+        <div class="visit__info">
+          <h3>Delivery</h3>
+          <p>Maadi, Mokattam, New Cairo, Sheikh Zayed, 6th of October. The fee depends on the area.</p>
+          <h3>Address</h3>
+          <address>24 Street 9, Maadi, Cairo</address>
+          <p class="micro">Demo address</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="order" id="order">
+    <div class="wrap order__grid">
+      <div data-reveal>
+        <p class="eyebrow">Order</p>
+        <h2 class="sec__title">Order</h2>
+        <p class="sec__lead">No payment on the site.</p>
+        <ol class="steps">
+          <li>Pick from the menu</li>
+          <li>Add date and area</li>
+          <li>Copy the message and send</li>
+        </ol>
+      </div>
+
+      <form class="form" id="order-form" data-reveal>
+        <div class="field">
+          <label for="f-name">Name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="f-occ">Occasion</label>
+          <select id="f-occ" name="occasion">
+            <option value="">Choose</option>
+            <option>Birthday</option>
+            <option>Wedding or engagement</option>
+            <option>Eid</option>
+            <option>Ramadan</option>
+            <option>Graduation</option>
+            <option>Gift</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-date">Pickup date</label>
+          <input id="f-date" name="date" type="date">
+        </div>
+        <div class="field">
+          <label for="f-method">Pickup or delivery</label>
+          <select id="f-method" name="method">
+            <option>Pickup from the shop</option>
+            <option>Delivery</option>
+          </select>
+        </div>
+        <div class="field field--full">
+          <label for="f-area">Area</label>
+          <input id="f-area" name="area" type="text" placeholder="Maadi" autocomplete="address-level2">
+        </div>
+        <div class="field field--full">
+          <label for="f-note">Notes</label>
+          <textarea id="f-note" name="note" rows="2" placeholder="Lettering, colours, allergies"></textarea>
+        </div>
+
+        <div class="note">
+          <p class="note__label">Your message</p>
+          <pre class="note__body" id="msg" aria-live="polite"></pre>
+          <div class="note__act">
+            <button class="btn btn--ghost" type="submit" data-copy>Copy message</button>
+            <a class="btn btn--solid" href="https://instagram.com/reda_mhmd.co" target="_blank" rel="noopener">Open Instagram</a>
+          </div>
+          <p class="note__hint">Instagram does not prefill the message. Copy it and paste it in the chat.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__row">
+    <div>
+      <p class="foot__brand">Qatr El Nada</p>
+      <p class="foot__line">Cakes and pastries, Maadi.</p>
+    </div>
+    <p><a href="https://instagram.com/reda_mhmd.co" target="_blank" rel="noopener">@reda_mhmd.co</a></p>
+    <p class="foot__credit">Site by <a href="https://instagram.com/reda_mhmd.co" target="_blank" rel="noopener">Reda</a></p>
+  </div>
+</footer>
+
+<script type="application/json" id="i18n">
+{
+  "shop": "Qatr El Nada",
+  "hello": "Order from the Qatr El Nada site",
+  "custom": "A custom cake (I'll describe it in the notes)",
+  "total": "Estimated total",
+  "currency": "EGP",
+  "fields": {
+    "name": "Name",
+    "occasion": "Occasion",
+    "date": "Pickup",
+    "method": "Pickup or delivery",
+    "area": "Area",
+    "note": "Notes"
+  },
+  "copy": "Copy message",
+  "copied": "Copied",
+  "open": "Open now",
+  "closed": "Closed now",
+  "menuOpen": "Menu",
+  "menuClose": "Close"
+}
+</script>
+<script src="../js/main.js"></script>
+</body>
+</html>

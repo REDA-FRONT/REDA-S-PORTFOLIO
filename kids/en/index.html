@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toot — kids' clothes, toys and gifts · Degla, Maadi</title>
+<meta name="description" content="Toot is a small shop in Degla, Maadi for children&#x27;s clothes, toys and gift sets, newborn to twelve.">
+<meta name="theme-color" content="#FFF8F0">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/baloo2-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/jakarta-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+/* theme before paint, and a flag so the reveal only hides content when JS runs */
+(function () {
+  var d = document.documentElement, t = null;
+  d.className += ' js';
+  try { t = localStorage.getItem('toot.theme'); } catch (e) {}
+  if (t !== 'light' && t !== 'dark') {
+    t = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+  }
+  try {
+    var q = new URLSearchParams(location.search).get('theme');
+    if (q === 'light' || q === 'dark') t = q;
+  } catch (e) {}
+  d.setAttribute('data-theme', t);
+  var m = document.querySelector('meta[name="theme-color"]');
+  if (m) m.setAttribute('content', t === 'dark' ? '#0F1A1E' : '#FFF8F0');
+})();
+</script>
+<link rel="stylesheet" href="../css/fonts.css">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head"><div class="wrap head-row">
+<a class="brand" href="#top">
+<span class="brand-mark" aria-hidden="true"><span>T</span></span>
+<span><span class="brand-word">Toot</span><span class="brand-sub">Kids' clothes and toys</span></span>
+</a>
+<nav class="nav" aria-label="Sections">
+<a href="#clothes">Clothes</a>
+<a href="#toys">Toys</a>
+<a href="#gifts">Gifts</a>
+<a href="#sizes">Sizes</a>
+<a href="#visit">Visit</a>
+</nav>
+<div class="tools">
+<a class="chip-link" href="../index.html" hreflang="ar" title="اقرأ الصفحة بالعربي">ع</a>
+<button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme"><svg class="i-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="i-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/></svg><span class="sr-only">Switch to dark theme</span></button>
+</div></div></header>
+<main id="main">
+<section class="hero"><div class="wrap hero-grid">
+<div class="hero-copy">
+<p class="sticker">Newborn to 12 years</p>
+<h1>The right size,<br><em>the first time.</em></h1>
+<p class="hero-lead">Clothes, toys and gifts for Cairo's little ones, newborn to twelve. Sizes are the child's height, so the fit is right the first time.</p>
+<div class="hero-cta"><a class="btn" href="#sizes">Find the size <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a><a class="link-arrow" href="#gifts">See the gifts <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></a></div>
+<p class="hero-note">Sizes are the child's height in centimetres, so a 104 is a 104 whichever maker it comes from.</p>
+</div>
+<div class="hero-art">
+<div class="arch"><img src="../img/hero-girl.jpg" width="880" height="1100" alt="A girl in a pink sweater on a pale studio background" fetchpriority="high"></div>
+<p class="badge">Delivery in 2–3 days</p>
+<div class="sq"><img src="../img/hero-boy.jpg" width="900" height="900" alt="A boy in a green sweater on a pale studio background"></div>
+</div></div></section>
+<div class="wrap"><ul class="facts">
+<li><span class="dot dot--1" aria-hidden="true"></span><span>Newborn to 12 years</span></li>
+<li><span class="dot dot--2" aria-hidden="true"></span><span>Cairo and Giza in 2–3 days</span></li>
+<li><span class="dot dot--3" aria-hidden="true"></span><span>Gift wrap and a handwritten card</span></li>
+<li><span class="dot dot--4" aria-hidden="true"></span><span>Exchange within 14 days</span></li>
+</ul></div>
+<section class="sec" id="clothes"><div class="wrap">
+<div class="sec-head"><p class="eyebrow">01 — Clothing</p><h2>Clothes by age</h2><p class="sec-sub">Four age bands, sized by height.</p></div>
+<div class="bands">
+<a class="band band--1" href="#grid-clothes">
+<span class="band-top"><span class="band-age"><span class="n" dir="ltr">0–12</span> <span class="band-unit">months</span></span><span class="band-meta">Sizes 50–80 · 4 pieces</span></span>
+<span class="band-note">Soft cotton and muslin, envelope necks, snaps at the leg.</span>
+</a>
+<a class="band band--2" href="#grid-clothes">
+<span class="band-top"><span class="band-age"><span class="n" dir="ltr">1–3</span> <span class="band-unit">years</span></span><span class="band-meta">Sizes 80–104 · 4 pieces</span></span>
+<span class="band-note">Roomy through the seat and shoulders for the climbing years.</span>
+</a>
+<a class="band band--3" href="#grid-clothes">
+<span class="band-top"><span class="band-age"><span class="n" dir="ltr">3–6</span> <span class="band-unit">years</span></span><span class="band-meta">Sizes 98–116 · 4 pieces</span></span>
+<span class="band-note">Washable, hard-wearing, cut a little longer.</span>
+</a>
+<a class="band band--4" href="#grid-clothes">
+<span class="band-top"><span class="band-age"><span class="n" dir="ltr">6–12</span> <span class="band-unit">years</span></span><span class="band-meta">Sizes 116–152 · 4 pieces</span></span>
+<span class="band-note">Denim, jersey and swim, for the years they choose their own clothes.</span>
+</a>
+</div>
+<div class="pgrid" id="grid-clothes">
+<article class="pcard pcard--a">
+<div class="pcard-art"><span class="pcard-tag">0–12 months</span><h3 class="pcard-name">Siwa muslin romper</h3><span class="pcard-size"><span class="n" dir="ltr">56 · 62 · 68</span></span></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">690</span></span><button class="enq" type="button" data-item="clothes" data-name="Siwa muslin romper">Enquire</button></span></div>
+</article>
+<article class="pcard pcard--b">
+<div class="pcard-art"><span class="pcard-tag">0–12 months</span><h3 class="pcard-name">Fayoum cotton set, two pieces</h3><span class="pcard-size"><span class="n" dir="ltr">62 · 68 · 74</span></span></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">850</span></span><button class="enq" type="button" data-item="clothes" data-name="Fayoum cotton set, two pieces">Enquire</button></span></div>
+</article>
+<article class="pcard pcard--c">
+<div class="pcard-art"><span class="pcard-tag">0–12 months</span><h3 class="pcard-name">Nile ribbed bodysuit</h3><span class="pcard-size"><span class="n" dir="ltr">50 · 56 · 62</span></span></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">420</span></span><button class="enq" type="button" data-item="clothes" data-name="Nile ribbed bodysuit">Enquire</button></span></div>
+</article>
+<article class="pcard pcard--d">
+<div class="pcard-art"><span class="pcard-tag">0–12 months</span><h3 class="pcard-name">Aswan muslin swaddle</h3><span class="pcard-size"><span class="n" dir="ltr">110 × 110 سم</span></span></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">520</span></span><button class="enq" type="button" data-item="clothes" data-name="Aswan muslin swaddle">Enquire</button></span></div>
+</article>
+<article class="pcard pcard--a">
+<div class="pcard-art"><span class="pcard-tag">1–3 years</span><h3 class="pcard-name">Dahab pinafore dress</h3><span class="pcard-size"><span class="n" dir="ltr">80 · 86 · 92</span></span></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">980</span></span><button class="enq" type="button" data-item="clothes" data-name="Dahab pinafore dress">Enquire</button></span></div>
+</article>
+<article class="pcard pcard--b">
+<div class="pcard-art"><span class="pcard-tag">1–3 years</span><h3 class="pcard-name">Saqqara dungarees</h3><span class="pcard-size"><span class="n" dir="ltr">86 · 92 · 98</span></span></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">890</span></span><button class="enq" type="button" data-item="clothes" data-name="Saqqara dungarees">Enquire</button></span></div>
+</article>
+<article class="pcard pcard--c">
+<div class="pcard-art"><span class="pcard-tag">1–3 years</span><h3 class="pcard-name">Bahariya linen shirt</h3><span class="pcard-size"><span class="n" dir="ltr">92 · 98 · 104</span></span></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">740</span></span><button class="enq" type="button" data-item="clothes" data-name="Bahariya linen shirt">Enquire</button></span></div>
+</article>
+<article class="pcard pcard--d">
+<div class="pcard-art"><span class="pcard-tag">1–3 years</span><h3 class="pcard-name">Korba knit cardigan</h3><span class="pcard-size"><span class="n" dir="ltr">80 · 86 · 92</span></span></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">760</span></span><button class="enq" type="button" data-item="clothes" data-name="Korba knit cardigan">Enquire</button></span></div>
+</article>
+<article class="pcard pcard--a">
+<div class="pcard-art"><span class="pcard-tag">3–6 years</span><h3 class="pcard-name">Luxor cotton tee</h3><span class="pcard-size"><span class="n" dir="ltr">98 · 104 · 110</span></span></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">380</span></span><button class="enq" type="button" data-item="clothes" data-name="Luxor cotton tee">Enquire</button></span></div>
+</article>
+<article class="pcard pcard--b">
+<div class="pcard-art"><span class="pcard-tag">3–6 years</span><h3 class="pcard-name">Rashid cotton shorts</h3><span class="pcard-size"><span class="n" dir="ltr">98 · 104 · 110</span></span></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">420</span></span><button class="enq" type="button" data-item="clothes" data-name="Rashid cotton shorts">Enquire</button></span></div>
+</article>
+<article class="pcard pcard--c">
+<div class="pcard-art"><span class="pcard-tag">3–6 years</span><h3 class="pcard-name">Tanta twirl dress</h3><span class="pcard-size"><span class="n" dir="ltr">98 · 104 · 110</span></span></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">950</span></span><button class="enq" type="button" data-item="clothes" data-name="Tanta twirl dress">Enquire</button></span></div>
+</article>
+<article class="pcard pcard--d">
+<div class="pcard-art"><span class="pcard-tag">3–6 years</span><h3 class="pcard-name">Sinai hooded jacket</h3><span class="pcard-size"><span class="n" dir="ltr">104 · 110 · 116</span></span></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">1,250</span></span><button class="enq" type="button" data-item="clothes" data-name="Sinai hooded jacket">Enquire</button></span></div>
+</article>
+<article class="pcard pcard--a">
+<div class="pcard-art"><span class="pcard-tag">6–12 years</span><h3 class="pcard-name">Giza jogger set</h3><span class="pcard-size"><span class="n" dir="ltr">116 · 128 · 140</span></span></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">1,150</span></span><button class="enq" type="button" data-item="clothes" data-name="Giza jogger set">Enquire</button></span></div>
+</article>
+<article class="pcard pcard--b">
+<div class="pcard-art"><span class="pcard-tag">6–12 years</span><h3 class="pcard-name">Alexandria stripe tee</h3><span class="pcard-size"><span class="n" dir="ltr">116 · 128 · 140 · 152</span></span></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">450</span></span><button class="enq" type="button" data-item="clothes" data-name="Alexandria stripe tee">Enquire</button></span></div>
+</article>
+<article class="pcard pcard--c">
+<div class="pcard-art"><span class="pcard-tag">6–12 years</span><h3 class="pcard-name">Nubia denim jacket</h3><span class="pcard-size"><span class="n" dir="ltr">128 · 140 · 152</span></span></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">1,650</span></span><button class="enq" type="button" data-item="clothes" data-name="Nubia denim jacket">Enquire</button></span></div>
+</article>
+<article class="pcard pcard--d">
+<div class="pcard-art"><span class="pcard-tag">6–12 years</span><h3 class="pcard-name">Hurghada swim shorts</h3><span class="pcard-size"><span class="n" dir="ltr">116 · 128 · 140</span></span></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">620</span></span><button class="enq" type="button" data-item="clothes" data-name="Hurghada swim shorts">Enquire</button></span></div>
+</article>
+</div></div></section>
+<section class="sec" id="toys"><div class="wrap">
+<div class="sec-head sec-head--split">
+<div class="sec-head-text"><p class="eyebrow">02 — Toys</p><h2>Toys</h2><p class="sec-sub">Beech, felt and cotton, and every toy carries its age.</p></div>
+<figure class="photo"><img src="../img/toys.jpg" width="880" height="1100" alt="A toddler playing with a wooden train" loading="lazy"></figure>
+</div>
+<div class="pgrid">
+<article class="pcard pcard--a">
+<div class="pcard-art"><span class="pcard-tag">Age 2+ · painted, no varnish</span><h3 class="pcard-name">Beechwood blocks, 24 pieces</h3></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">1,100</span></span><button class="enq" type="button" data-item="toys" data-name="Beechwood blocks, 24 pieces">Enquire</button></span></div>
+</article>
+<article class="pcard pcard--b">
+<div class="pcard-art"><span class="pcard-tag">Age 1+ · six rings</span><h3 class="pcard-name">Stacking rings, beech</h3></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">650</span></span><button class="enq" type="button" data-item="toys" data-name="Stacking rings, beech">Enquire</button></span></div>
+</article>
+<article class="pcard pcard--c">
+<div class="pcard-art"><span class="pcard-tag">Age 18m+ · eight shapes</span><h3 class="pcard-name">Shape sorter cube</h3></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">780</span></span><button class="enq" type="button" data-item="toys" data-name="Shape sorter cube">Enquire</button></span></div>
+</article>
+<article class="pcard pcard--d">
+<div class="pcard-art"><span class="pcard-tag">Age 4+ · printed in Cairo</span><h3 class="pcard-name">Cairo map puzzle, 48 pieces</h3></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">540</span></span><button class="enq" type="button" data-item="toys" data-name="Cairo map puzzle, 48 pieces">Enquire</button></span></div>
+</article>
+<article class="pcard pcard--a">
+<div class="pcard-art"><span class="pcard-tag">Age 3+ · nine pieces</span><h3 class="pcard-name">Felt vegetable basket</h3></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">690</span></span><button class="enq" type="button" data-item="toys" data-name="Felt vegetable basket">Enquire</button></span></div>
+</article>
+<article class="pcard pcard--b">
+<div class="pcard-art"><span class="pcard-tag">Age 3+ · squares and triangles</span><h3 class="pcard-name">Magnetic tiles, 32 pieces</h3></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">1,850</span></span><button class="enq" type="button" data-item="toys" data-name="Magnetic tiles, 32 pieces">Enquire</button></span></div>
+</article>
+<article class="pcard pcard--c">
+<div class="pcard-art"><span class="pcard-tag">Age 12m+ · beech, rubber wheels</span><h3 class="pcard-name">Ride-on walker</h3></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">2,400</span></span><button class="enq" type="button" data-item="toys" data-name="Ride-on walker">Enquire</button></span></div>
+</article>
+<article class="pcard pcard--d">
+<div class="pcard-art"><span class="pcard-tag">Age 0+ · machine washable</span><h3 class="pcard-name">Cotton rag doll, 28 cm</h3></div>
+<div class="pcard-foot"><span class="pcard-buy"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">620</span></span><button class="enq" type="button" data-item="toys" data-name="Cotton rag doll, 28 cm">Enquire</button></span></div>
+</article>
+</div>
+<p class="fine">Toys marked 3+ are not suitable for children under three: they contain small parts that can be swallowed.</p>
+</div></section>
+<section class="sec" id="gifts"><div class="wrap">
+<div class="sec-head sec-head--split">
+<div class="sec-head-text"><p class="eyebrow">03 — Gift sets</p><h2>Gift sets</h2><p class="sec-sub">Kraft paper, cotton string and a card written by hand, in Arabic or English. Wrapping is free; a printed card or ribbon is 40 EGP.</p></div>
+<figure class="photo"><img src="../img/gift.jpg" width="880" height="1100" alt="Folded baby clothes with flowers" loading="lazy"></figure>
+</div>
+<div class="ggrid">
+<article class="gset">
+<div class="gset-body"><h3>Newborn welcome box</h3><span class="pcard-tag">0–6 months · size 62</span><ul>
+<li>Muslin romper, size 62</li>
+<li>Muslin swaddle, 110 × 110 cm</li>
+<li>Cotton hat and mittens</li>
+<li>Handwritten card</li>
+</ul></div>
+<div class="gset-foot"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">1,750</span></span><button class="enq" type="button" data-item="gift" data-name="Newborn welcome box">Enquire</button></div>
+</article>
+<article class="gset">
+<div class="gset-body"><h3>First birthday set</h3><span class="pcard-tag">1–2 years · size 86</span><ul>
+<li>Ribbed bodysuit, size 86</li>
+<li>Stacking rings, beech</li>
+<li>Cotton bib</li>
+<li>Handwritten card</li>
+</ul></div>
+<div class="gset-foot"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">1,450</span></span><button class="enq" type="button" data-item="gift" data-name="First birthday set">Enquire</button></div>
+</article>
+<article class="gset">
+<div class="gset-body"><h3>Big sibling kit</h3><span class="pcard-tag">3–6 years · size 104</span><ul>
+<li>Cotton tee, size 104</li>
+<li>Small cotton tote with their name</li>
+<li>Sheet of stickers</li>
+<li>Handwritten card</li>
+</ul></div>
+<div class="gset-foot"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">950</span></span><button class="enq" type="button" data-item="gift" data-name="Big sibling kit">Enquire</button></div>
+</article>
+<article class="gset">
+<div class="gset-body"><h3>Eid box</h3><span class="pcard-tag">2–6 years · you choose the size</span><ul>
+<li>Pinafore dress or linen shirt</li>
+<li>Cotton rag doll, 28 cm</li>
+<li>Cotton socks, two pairs</li>
+<li>Handwritten card</li>
+</ul></div>
+<div class="gset-foot"><span class="price"><span class="cur">EGP</span> <span class="n" dir="ltr">1,900</span></span><button class="enq" type="button" data-item="gift" data-name="Eid box">Enquire</button></div>
+</article>
+</div>
+<p class="fine">Something smaller? A muslin square, a wooden rattle and a card in a paper bag is 480 EGP, made while you wait.</p>
+</div></section>
+<section class="sec" id="sizes"><div class="wrap">
+<div class="sec-head"><p class="eyebrow">04 — Size guide</p><h2>Find the size</h2><p class="sec-sub">Measure from the floor to the top of the head, shoes off.</p></div>
+<div class="finder">
+<div class="finder-fields">
+<div class="field"><label for="f-height">Child's height, in cm</label><input id="f-height" type="number" inputmode="numeric" min="30" max="180" ></div>
+<div class="field"><label for="f-age">Or their age</label><select id="f-age"><option value="">Not sure</option></select></div>
+</div>
+<div class="finder-out-wrap"><span class="finder-label">Your size</span><div class="finder-out" id="finder-out" aria-live="polite">Type a height, or pick an age.</div></div>
+</div>
+<div class="tables">
+<div class="table-block"><h3>Baby, 0–24 months</h3><table class="tbl"><thead><tr>
+<th scope="col">Size</th>
+<th scope="col">Height</th>
+<th scope="col">Age</th>
+</tr></thead><tbody>
+<tr><th scope="row">50</th><td data-l="Height"><span class="n" dir="ltr">44–56 cm</span></td><td data-l="Age">newborn</td></tr>
+<tr><th scope="row">56</th><td data-l="Height"><span class="n" dir="ltr">56–62 cm</span></td><td data-l="Age">1–2 months</td></tr>
+<tr><th scope="row">62</th><td data-l="Height"><span class="n" dir="ltr">62–68 cm</span></td><td data-l="Age">2–4 months</td></tr>
+<tr><th scope="row">68</th><td data-l="Height"><span class="n" dir="ltr">68–74 cm</span></td><td data-l="Age">4–6 months</td></tr>
+<tr><th scope="row">74</th><td data-l="Height"><span class="n" dir="ltr">74–80 cm</span></td><td data-l="Age">6–9 months</td></tr>
+<tr><th scope="row">80</th><td data-l="Height"><span class="n" dir="ltr">80–86 cm</span></td><td data-l="Age">9–12 months</td></tr>
+<tr><th scope="row">86</th><td data-l="Height"><span class="n" dir="ltr">86–92 cm</span></td><td data-l="Age">12–18 months</td></tr>
+<tr><th scope="row">92</th><td data-l="Height"><span class="n" dir="ltr">92–98 cm</span></td><td data-l="Age">18–24 months</td></tr>
+</tbody></table></div>
+<div class="table-block"><h3>Children, 2–12 years</h3><table class="tbl tbl--wide"><thead><tr>
+<th scope="col">Size</th>
+<th scope="col">Height</th>
+<th scope="col">Age</th>
+<th scope="col">Chest</th>
+<th scope="col">Waist</th>
+</tr></thead><tbody>
+<tr><th scope="row">98</th><td data-l="Height"><span class="n" dir="ltr">98–104 cm</span></td><td data-l="Age">2–3 years</td><td data-l="Chest"><span class="n" dir="ltr">54 cm</span></td><td data-l="Waist"><span class="n" dir="ltr">51 cm</span></td></tr>
+<tr><th scope="row">104</th><td data-l="Height"><span class="n" dir="ltr">104–110 cm</span></td><td data-l="Age">3–4 years</td><td data-l="Chest"><span class="n" dir="ltr">56 cm</span></td><td data-l="Waist"><span class="n" dir="ltr">52 cm</span></td></tr>
+<tr><th scope="row">110</th><td data-l="Height"><span class="n" dir="ltr">110–116 cm</span></td><td data-l="Age">4–5 years</td><td data-l="Chest"><span class="n" dir="ltr">58 cm</span></td><td data-l="Waist"><span class="n" dir="ltr">53 cm</span></td></tr>
+<tr><th scope="row">116</th><td data-l="Height"><span class="n" dir="ltr">116–122 cm</span></td><td data-l="Age">5–6 years</td><td data-l="Chest"><span class="n" dir="ltr">60 cm</span></td><td data-l="Waist"><span class="n" dir="ltr">54 cm</span></td></tr>
+<tr><th scope="row">122</th><td data-l="Height"><span class="n" dir="ltr">122–128 cm</span></td><td data-l="Age">6–7 years</td><td data-l="Chest"><span class="n" dir="ltr">62 cm</span></td><td data-l="Waist"><span class="n" dir="ltr">55 cm</span></td></tr>
+<tr><th scope="row">128</th><td data-l="Height"><span class="n" dir="ltr">128–134 cm</span></td><td data-l="Age">7–8 years</td><td data-l="Chest"><span class="n" dir="ltr">65 cm</span></td><td data-l="Waist"><span class="n" dir="ltr">57 cm</span></td></tr>
+<tr><th scope="row">134</th><td data-l="Height"><span class="n" dir="ltr">134–140 cm</span></td><td data-l="Age">8–9 years</td><td data-l="Chest"><span class="n" dir="ltr">68 cm</span></td><td data-l="Waist"><span class="n" dir="ltr">59 cm</span></td></tr>
+<tr><th scope="row">140</th><td data-l="Height"><span class="n" dir="ltr">140–146 cm</span></td><td data-l="Age">9–10 years</td><td data-l="Chest"><span class="n" dir="ltr">71 cm</span></td><td data-l="Waist"><span class="n" dir="ltr">61 cm</span></td></tr>
+<tr><th scope="row">146</th><td data-l="Height"><span class="n" dir="ltr">146–152 cm</span></td><td data-l="Age">10–11 years</td><td data-l="Chest"><span class="n" dir="ltr">74 cm</span></td><td data-l="Waist"><span class="n" dir="ltr">63 cm</span></td></tr>
+<tr><th scope="row">152</th><td data-l="Height"><span class="n" dir="ltr">152–158 cm</span></td><td data-l="Age">11–12 years</td><td data-l="Chest"><span class="n" dir="ltr">77 cm</span></td><td data-l="Waist"><span class="n" dir="ltr">65 cm</span></td></tr>
+</tbody></table></div>
+<div class="table-block"><h3>Shoes</h3><table class="tbl"><thead><tr>
+<th scope="col">EU</th>
+<th scope="col">Foot length</th>
+<th scope="col">Age, roughly</th>
+</tr></thead><tbody>
+<tr><th scope="row">20</th><td data-l="Foot length"><span class="n" dir="ltr">12.0–12.7 cm</span></td><td data-l="Age, roughly">9–12 months</td></tr>
+<tr><th scope="row">22</th><td data-l="Foot length"><span class="n" dir="ltr">13.3–14.0 cm</span></td><td data-l="Age, roughly">12–18 months</td></tr>
+<tr><th scope="row">24</th><td data-l="Foot length"><span class="n" dir="ltr">14.6–15.2 cm</span></td><td data-l="Age, roughly">18–24 months</td></tr>
+<tr><th scope="row">26</th><td data-l="Foot length"><span class="n" dir="ltr">15.9–16.5 cm</span></td><td data-l="Age, roughly">2–3 years</td></tr>
+<tr><th scope="row">28</th><td data-l="Foot length"><span class="n" dir="ltr">17.1–17.8 cm</span></td><td data-l="Age, roughly">3–4 years</td></tr>
+<tr><th scope="row">30</th><td data-l="Foot length"><span class="n" dir="ltr">18.4–19.1 cm</span></td><td data-l="Age, roughly">4–6 years</td></tr>
+<tr><th scope="row">32</th><td data-l="Foot length"><span class="n" dir="ltr">19.7–20.3 cm</span></td><td data-l="Age, roughly">6–8 years</td></tr>
+<tr><th scope="row">34</th><td data-l="Foot length"><span class="n" dir="ltr">21.0–21.6 cm</span></td><td data-l="Age, roughly">8–10 years</td></tr>
+<tr><th scope="row">35</th><td data-l="Foot length"><span class="n" dir="ltr">21.6–22.3 cm</span></td><td data-l="Age, roughly">10–12 years</td></tr>
+</tbody></table></div>
+</div>
+<div class="notes">
+<div class="note"><h3>Between two sizes?</h3><p>Take the larger size in cotton jersey, which can shrink about 3% in the first wash. Take the smaller size in knitwear, which relaxes with wear.</p></div>
+<div class="note"><h3>How to measure</h3><ul><li>Height: against a wall, heels together, shoes off.</li><li>Chest: around the widest part, under the arms, one finger of room.</li><li>Waist: around the natural waist, above the hip bone.</li></ul></div>
+</div></div></section>
+<section class="sec" id="order"><div class="wrap">
+<div class="sec-head"><p class="eyebrow">05 — How to order</p><h2>How to order</h2><p class="sec-sub">There is no checkout here. Choose, send, and we reply.</p></div>
+<ol class="steps">
+<li class="step"><span class="step-n">01</span><h3>Choose</h3><p>The piece and the size. If you are unsure, send the height.</p></li>
+<li class="step"><span class="step-n">02</span><h3>Send</h3><p>Fill the form and it writes the message for you.</p></li>
+<li class="step"><span class="step-n">03</span><h3>Confirm</h3><p>We reply with what is in stock, the total and the day it arrives, and hold the piece for 48 hours.</p></li>
+<li class="step"><span class="step-n">04</span><h3>Receive</h3><p>Cash on delivery, card in the shop, or InstaPay.</p></li>
+</ol>
+<p class="fine">Delivery in Cairo and Giza is 60 EGP, free over 1,500 EGP. Pickup is free.</p>
+<div class="order-grid">
+<div class="order-aside">
+<h3 class="order-title">Order on Instagram</h3>
+<p class="sec-sub">The form writes the message; copy it and send it in a DM. Instagram does not open a pre-filled message.</p>
+<a class="ig-line" href="https://instagram.com/reda_mhmd.co" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg><span>Or write to us on Instagram: <span dir="ltr">@reda_mhmd.co</span></span></a>
+<p class="come-in"><strong>Or come in</strong>22 Street 231, Degla, Maadi. Saturday to Thursday, 10:00 to 21:00.</p>
+</div>
+<div class="order-card">
+<div class="order-fields">
+<div class="field"><label for="e-item">What are you looking for?</label><select id="e-item"><option value="">Not sure yet</option></select></div>
+<div class="field"><label for="e-age">Child's age</label><select id="e-age"><option value="">Not sure</option></select></div>
+<div class="field"><label for="e-size">Size, if you know it</label><input id="e-size" type="text" autocomplete="off"></div>
+<div class="field"><label for="e-name">Your name</label><input id="e-name" type="text" autocomplete="name"></div>
+<div class="field field-wide"><label for="e-note">Anything else</label><textarea id="e-note" rows="2"></textarea></div>
+</div>
+<div class="preview"><p class="preview-label">The message you will send</p><p class="preview-body" id="preview-body"></p></div>
+<div class="order-actions"><a class="btn btn--ink" id="ig-link" href="https://instagram.com/reda_mhmd.co" target="_blank" rel="noopener">Open Instagram <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a><button class="btn" id="copy-btn" type="button">Copy message</button></div>
+<p class="copy-status" id="copy-status" aria-live="polite"></p>
+</div></div></div></section>
+<section class="sec" id="visit"><div class="wrap">
+<div class="sec-head"><p class="eyebrow">06 — The shop</p><h2>The shop</h2></div>
+<div class="visit-grid">
+<div class="visit-photo"><figure class="photo"><img src="../img/toddler.jpg" width="800" height="1000" alt="A smiling toddler on a pale background" loading="lazy"></figure><p class="badge">Five minutes on foot from Road 9</p></div>
+<div>
+<div class="visit-block"><h3>Where</h3><p>22 Street 231, Degla, Maadi. Second floor, green door, above the pharmacy on the corner.</p></div>
+<div class="visit-block"><h3>Hours</h3><table class="tbl tbl--hours"><tbody>
+<tr><th scope="row">Saturday – Thursday</th><td class="hours-time"><span class="n" dir="ltr">10:00 – 21:00</span></td></tr>
+<tr><th scope="row">Friday</th><td class="hours-time"><span class="n" dir="ltr">13:30 – 21:00</span></td></tr>
+<tr><th scope="row">Ramadan</th><td class="hours-time"><span class="n" dir="ltr">11:00 – 16:00</span> and <span class="n" dir="ltr">20:00 – 01:00</span></td></tr>
+</tbody></table><p class="fine">Closed on the first day of Eid al-Fitr and Eid al-Adha.</p></div>
+<div class="visit-block"><h3>Delivery</h3><table class="tbl tbl--delivery"><tbody>
+<tr><th scope="row">Cairo and Giza</th><td><span class="n" dir="ltr">2–3</span> days · <span class="n" dir="ltr">60</span> EGP</td></tr>
+<tr><th scope="row">Free over</th><td><span class="n" dir="ltr">1,500</span> EGP</td></tr>
+<tr><th scope="row">Pickup from the shop</th><td>Free</td></tr>
+<tr><th scope="row">Alexandria, Mansoura, the coast</th><td><span class="n" dir="ltr">3–5</span> days · from <span class="n" dir="ltr">90</span> EGP</td></tr>
+</tbody></table></div>
+</div></div></div></section>
+</main>
+<footer class="site-foot"><div class="wrap">
+<div class="foot-grid">
+<div><p class="foot-word">Toot</p><p class="foot-line">Kids' clothes, toys and small gifts. Degla, Maadi, Cairo. Since 2018.</p></div>
+<div class="foot-col"><h3>Shop</h3><p>22 Street 231, Degla<br>Maadi, Cairo</p></div>
+<div class="foot-col"><h3>Hours</h3><p>Sat–Thu 10:00–21:00<br>Fri 13:30–21:00</p></div>
+<div class="foot-col"><h3>Go to</h3><ul><li><a href="#clothes">Clothes</a></li><li><a href="#sizes">Size guide</a></li><li><a href="#order">How to order</a></li><li><a href="https://instagram.com/reda_mhmd.co" target="_blank" rel="noopener">Instagram</a></li></ul></div>
+</div>
+<div class="foot-note">
+<p class="disclaimer"><strong>Concept demo.</strong> Toot is a fictional shop, invented as a design concept for a portfolio. It is not a real business, the address is a placeholder, and nothing on this page can be bought.</p>
+<p class="foot-meta"><span>Site designed by Reda.</span><span class="dot" aria-hidden="true">·</span><a href="https://instagram.com/reda_mhmd.co" target="_blank" rel="noopener">Message me on Instagram <span dir="ltr">(@reda_mhmd.co)</span></a><span class="dot" aria-hidden="true">·</span><span>Prices in EGP, including VAT. Page last updated December 2026.</span></p>
+</div></div></footer>
+<script src="../js/app.js" defer></script>
+</body></html>
